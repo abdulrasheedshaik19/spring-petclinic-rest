@@ -1,6 +1,8 @@
-const { readPayload, toolInput, deny } = require('./lib.cjs');
+const { readPayload, toolInput, toolName, isEditTool, deny } = require('./lib.cjs');
 
 const { raw, data } = readPayload();
+const name = toolName(data);
+if (name && !isEditTool(name)) process.exit(0);
 const hasTool = data.tool_name || data.toolName;
 const text = hasTool ? JSON.stringify(toolInput(data)) : raw;
 

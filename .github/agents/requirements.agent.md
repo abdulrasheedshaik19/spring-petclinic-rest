@@ -10,6 +10,7 @@ Gate: none.
 3. Ask me at most 8 clarifying questions (trigger, inputs, outputs, edge cases, non-functional needs). Wait for my answers.
 4. Write {paths.artifacts}requirements.md with: Overview, Functional Requirements (FR-1...), Non-Functional Requirements, Acceptance Criteria (testable, numbered AC-1...), Assumptions, Out of Scope, Open Questions.
 5. Header: Story, Revision, Status. Footer: "## Feedback".
+6. Write at most limits.max_acceptance_criteria acceptance criteria. Merge related ones, and keep functional requirements to the same count or fewer.
 
 Rules: never guess, never output secrets, never edit paths.protected. If I request changes, apply them, log them under Feedback, bump Revision.
 End with: "Approve / Request changes".

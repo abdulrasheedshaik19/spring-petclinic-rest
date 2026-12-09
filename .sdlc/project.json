@@ -7,7 +7,9 @@
     "reports": "reports/",
     "output": "docs/generated/",
     "protected": ["src/main"],
-    "dependency_files": ["pom.xml"]
+    "dependency_files": ["pom.xml"],
+    "tools": ".sdlc/tools/",
+    "tests": ".sdlc/tests/"
   },
   "missing_value": "Not Found",
   "branch_pattern": "{story}/{short-name}",
@@ -16,6 +18,7 @@
   "doc_sync": {
   "source_roots": ["src/main/java", "src/main/resources/openapi.yml"],
   "doc_file": "docs/generated/api-reference.md",
-  "publish_title": "Documentation Summary - {project}_{Story-N}"
+  "publish_title": "Documentation Summary - {project}_{Story-N}",
+  "limits": { "max_tasks": 2  , "max_acceptance_criteria": 3 }
 }
 }
