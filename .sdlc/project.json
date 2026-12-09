@@ -1,0 +1,21 @@
+{
+  "project": { "name": "spring-petclinic-rest", "stack": "Java, Spring Boot, Maven" },
+  "story_source": "Confluence space Capstonesp, via the atlassian MCP server",
+  "publish_target": "Confluence space Capstonesp, via the atlassian MCP server",
+  "paths": {
+    "artifacts": "docs/sdlc/{story}/",
+    "reports": "reports/",
+    "output": "docs/generated/",
+    "protected": ["src/main"],
+    "dependency_files": ["pom.xml"]
+  },
+  "missing_value": "Not Found",
+  "branch_pattern": "{story}/{short-name}",
+  "test_command": "",
+  "design_review_focus": ["missing files", "empty input", "rate limits", "secret leakage", "missing fields", "integration failure", "partial runs"],
+  "doc_sync": {
+  "source_roots": ["src/main/java", "src/main/resources/openapi.yml"],
+  "doc_file": "docs/generated/api-reference.md",
+  "publish_title": "Documentation Summary - {project}_{Story-N}"
+}
+}

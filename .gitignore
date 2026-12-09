@@ -7,6 +7,7 @@ target/*
 /target
 
 generated/
+!docs/generated/
 
 # Easier branch switching
 springboot-petclinic-client/
@@ -24,3 +25,21 @@ springboot-petclinic-server/
 
 # newman reports
 ./src/test/postman/reports/
+
+.env
+blocked.md
+.sdlc/hooks/last-payload.json
+
+# Agentic SDLC
+!docs/generated/
+.env.*
+!.env.example
+*.pem
+*.key
+.github/copilot/settings.local.json
+
+# Windows
+Thumbs.db
+desktop.ini
+# Local MCP config with real credentials
+.vscode/mcp.json

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "node .sdlc/hooks/secret-check.cjs",
+        "powershell": "node .sdlc/hooks/secret-check.cjs",
+        "timeoutSec": 10
+      },
+      {
+        "type": "command",
+        "bash": "node .sdlc/hooks/gate-check.cjs",
+        "powershell": "node .sdlc/hooks/gate-check.cjs",
+        "timeoutSec": 10
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "bash": "node .sdlc/hooks/audit-log.cjs",
+        "powershell": "node .sdlc/hooks/audit-log.cjs",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "inputs": [
+    {
+      "id": "atl-email",
+      "type": "promptString",
+      "description": "Atlassian email"
+    },
+    {
+      "id": "atl-token",
+      "type": "promptString",
+      "description": "Atlassian API token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "atlassian": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["mcp-atlassian"],
+      "env": {
+        "CONFLUENCE_URL": "https://your-org.atlassian.net/wiki",
+        "CONFLUENCE_USERNAME": "${input:atl-email}",
+        "CONFLUENCE_API_TOKEN": "${input:atl-token}"
+      }
+    }
+  }
+}
