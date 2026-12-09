@@ -19,6 +19,6 @@
   "source_roots": ["src/main/java", "src/main/resources/openapi.yml"],
   "doc_file": "docs/generated/api-reference.md",
   "publish_title": "Documentation Summary - {project}_{Story-N}",
-  "limits": { "max_tasks": 2  , "max_acceptance_criteria": 3 }
+  "limits": { "max_tasks": 2, "max_acceptance_criteria": 2 }
 }
 }
