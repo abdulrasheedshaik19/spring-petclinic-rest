@@ -1,0 +1,9 @@
+openapi: 3.0.1
+paths:
+  /owners:
+    get:
+      summary: Owners
+      description: <PRIVATE_KEY_MARKER>
+      responses:
+        200:
+          description: Owners found

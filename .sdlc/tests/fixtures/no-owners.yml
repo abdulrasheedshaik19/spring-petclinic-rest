@@ -1,0 +1,8 @@
+openapi: 3.0.1
+paths:
+  /pets:
+    get:
+      summary: Get pets
+      responses:
+        200:
+          description: Pets found
