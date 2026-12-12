@@ -43,3 +43,5 @@ Thumbs.db
 desktop.ini
 # Local MCP config with real credentials
 .vscode/mcp.json
+# Node dependencies for SDLC tools
+.sdlc/tools/node_modules/

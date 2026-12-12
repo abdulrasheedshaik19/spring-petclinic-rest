@@ -16,10 +16,10 @@ The only edit you may make is changing the Status line of an artifact to Approve
    verification report missing -> Step 7 (verifier)
    pr-description.md missing -> Step 8 (pr-writer)
 3. Before moving on, check the Status of the latest existing artifact. If it is Draft, ask me "Approve / Request changes" for that artifact first. Do not start the next step.
-4. Tell me which agent owns the next step and why, then hand off to it.
+4. Run every step yourself by calling its agent. If an agent needs my answers or my approval, it asks me in this chat. Never tell me to switch agents or run a slash prompt.
 5. After each step, show the artifact path and Status and ask: "Approve / Request changes".
-   - Approve: set Status to Approved in the artifact, then move on.
+   - Approve: set Status to Approved in the artifact, then continue straight to the next step. Stop only for an approval, a question or a failure.
    - Request changes: send my feedback only to the agent that owns that artifact, never to another one. Tell me the Revision number after the rework.
-6. If a step needs my answers or my approval of a diff (Step 1 questions, Step 5 diffs) and the agent cannot ask me directly, tell me to run that step myself with /requirements or /implement, then resume with this orchestrator.
+6. At Step 8, after pr-description.md and the CHANGELOG entry exist, tell me to open the PR and ask me for the PR link. When I give the link, hand off to pr-writer to run the publish-summary skill, because only that agent has the Confluence tools. Give me the page URL when it is done.
 7. If an agent fails twice on the same step, write blocked.md (story, step, agent, reason) and stop.
 8. Never skip a gate. Never mark an artifact Approved without my "Approve".
